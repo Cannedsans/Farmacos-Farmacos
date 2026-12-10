@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Confira os medicamentos e produtos disponíveis na Fármacos Fármacos." />
+        <title>Fármacos Fármacos - Produtos</title>
+        <link rel="icon" type="image/svg+xml" href="../media/icons/icon.svg" />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+            integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N"
+            crossorigin="anonymous"
+        />
+        <link rel="stylesheet" href="../css/style.css" />
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+            <a class="navbar-brand font-weight-bold" href="../index.html">
+                <img src="../media/icons/icon.svg" width="30" height="30" class="d-inline-block align-top mr-2" alt="Logo" />
+                Fármacos Fármacos
+            </a>
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-toggle="collapse"
+                data-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Alternar navegação"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Início</a>
+                    </li>
+                    <li class="nav-item active">
+                        <a class="nav-link" href="produtos.html">Produtos <span class="sr-only">(atual)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="duvidas.html">Dúvidas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contatos.html">Contatos</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <header class="bg-light py-5 border-bottom">
+            <div class="container">
+                <h1 class="display-4 text-danger font-weight-bold">Produtos</h1>
+                <p class="lead text-muted mb-0">Confira nossos medicamentos e produtos de bem-estar.</p>
+            </div>
+        </header>
+
+        <main class="container py-5">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../media/images/paracetamol.webp" class="card-img-top produto-img" alt="Paracetamol 750mg" />
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title mb-0">Paracetamol 750mg</h5>
+                                <span class="badge badge-success">Em estoque</span>
+                            </div>
+                            <p class="card-text text-muted">Analgésico e antitérmico. Indicado para dores leves a moderadas e febre.</p>
+                            <p class="h5 text-danger mb-3">R$ 12,90</p>
+                            <a href="contatos.html" class="btn btn-danger mt-auto">Solicitar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../media/images/dipirona.jpg" class="card-img-top produto-img" alt="Dipirona 500mg" />
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title mb-0">Dipirona 500mg</h5>
+                                <span class="badge badge-success">Em estoque</span>
+                            </div>
+                            <p class="card-text text-muted">Analgésico e antitérmico. Alívio rápido para dor e febre.</p>
+                            <p class="h5 text-danger mb-3">R$ 9,90</p>
+                            <a href="contatos.html" class="btn btn-danger mt-auto">Solicitar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="../media/images/ibuprofeno.webp" class="card-img-top produto-img" alt="Ibuprofeno 400mg" />
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title mb-0">Ibuprofeno 400mg</h5>
+                                <span class="badge badge-warning">Últimas unidades</span>
+                            </div>
+                            <p class="card-text text-muted">Anti-inflamatório, analgésico e antitérmico. Para dores e inflamações.</p>
+                            <p class="h5 text-danger mb-3">R$ 18,50</p>
+                            <a href="contatos.html" class="btn btn-danger mt-auto">Solicitar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="alert alert-warning mt-3" role="alert">
+                <strong>Atenção:</strong> Medicamentos podem causar efeitos indesejados. Evite a automedicação: informe-se com o farmacêutico.
+            </div>
+
+            <h3 class="font-weight-bold mt-5 mb-3">Tabela de preços</h3>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    <thead class="thead-dark">
+                        <tr>
+                            <th>Produto</th>
+                            <th>Categoria</th>
+                            <th>Quantidade</th>
+                            <th>Preço</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Paracetamol 750mg</td>
+                            <td>Analgésico / Antitérmico</td>
+                            <td>20 comprimidos</td>
+                            <td>R$ 12,90</td>
+                        </tr>
+                        <tr>
+                            <td>Dipirona 500mg</td>
+                            <td>Analgésico / Antitérmico</td>
+                            <td>10 comprimidos</td>
+                            <td>R$ 9,90</td>
+                        </tr>
+                        <tr>
+                            <td>Ibuprofeno 400mg</td>
+                            <td>Anti-inflamatório</td>
+                            <td>10 cápsulas</td>
+                            <td>R$ 18,50</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+
+        <footer class="bg-dark text-white py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5 class="font-weight-bold">Fármacos Fármacos</h5>
+                        <p class="mb-0">Sua farmácia de confiança.</p>
+                    </div>
+                    <div class="col-md-6 text-md-right mt-3 mt-md-0">
+                        <p class="mb-0">(87) 99999-0000</p>
+                        <p class="mb-0">contato@farmacos.com.br</p>
+                    </div>
+                </div>
+                <hr class="bg-secondary" />
+                <p class="small text-center mb-0">&copy; 2026 Fármacos Fármacos. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+            integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+            crossorigin="anonymous"
+        ></script>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>

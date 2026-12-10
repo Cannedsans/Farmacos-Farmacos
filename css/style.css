@@ -1,0 +1,72 @@
+:root {
+    --cor-principal: #dc3545;
+    --cor-principal-escura: #b52a37;
+    --cor-fundo: #f8f9fa;
+    --cor-texto: #333333;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--cor-texto);
+    background-color: #ffffff;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.navbar .nav-link {
+    transition: opacity 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+    opacity: 0.85;
+}
+
+header.jumbotron,
+header.bg-light {
+    background: linear-gradient(180deg, #ffffff 0%, var(--cor-fundo) 100%);
+}
+
+.card {
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12);
+}
+
+.btn-danger {
+    background-color: var(--cor-principal);
+    border-color: var(--cor-principal);
+}
+
+.btn-danger:hover {
+    background-color: var(--cor-principal-escura);
+    border-color: var(--cor-principal-escura);
+}
+
+footer {
+    font-size: 0.95rem;
+}
+
+footer hr {
+    opacity: 0.3;
+}
+
+.section-title {
+    color: var(--cor-principal);
+}
+
+.produto-img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.form-control:focus {
+    border-color: #f1aeb5;
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.2);
+}
